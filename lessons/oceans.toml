@@ -1,0 +1,105 @@
+title = "The five oceans"
+summary = "The salty water that covers most of Earth."
+order = 2
+stage = "Start here"
+checked = "2026-12-17"
+
+[[source]]
+title = "NOAA: How many oceans are there?"
+url = "https://oceanservice.noaa.gov/facts/howmanyoceans.html"
+
+[[source]]
+title = "Wikipedia: Ocean"
+url = "https://en.wikipedia.org/wiki/Ocean"
+
+[[step]]
+title = "One big ocean"
+text = "The ocean is salt water. It covers about 71 out of every 100 parts of Earth's surface: more than two thirds. All of it joins up into one world ocean."
+
+[step.check]
+prompt = "What kind of water is in the ocean?"
+answer = "Salt water"
+wrong = ["Fresh water", "Ice only", "Rain water only"]
+why = "The ocean is a body of salt water."
+
+[[step]]
+title = "Five names"
+text = "People divide the world ocean into five oceans: the Pacific, the Atlantic, the Indian, the Southern and the Arctic."
+
+[step.check]
+kind = "type"
+prompt = "How many oceans are there?"
+answer = "5"
+accept = ["five"]
+why = "Five oceans are usually named."
+
+[[step]]
+title = "The biggest"
+text = "The Pacific is the largest ocean. It holds about half of all the ocean's water. The Atlantic is second and the Indian Ocean is third."
+
+[step.check]
+prompt = "Which is the largest ocean?"
+answer = "The Pacific"
+wrong = ["The Atlantic", "The Indian", "The Arctic"]
+why = "The Pacific holds about half of all the ocean's water."
+
+[[step]]
+title = "The smallest"
+text = "The Arctic Ocean is the smallest. The Southern Ocean starts at the coast of Antarctica."
+
+[[step]]
+kind = "fact"
+title = "The newest name"
+text = "People used to name four oceans. Now most countries, including the United States, also count the Southern Ocean, making five."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+kind = "order"
+prompt = "Put the oceans in order, largest first."
+items = ["Pacific", "Atlantic", "Indian", "Southern", "Arctic"]
+why = "The Pacific is largest and the Arctic is smallest."
+
+[[practice.question]]
+prompt = "Which is the smallest ocean?"
+answer = "The Arctic"
+wrong = ["The Pacific", "The Indian", "The Atlantic"]
+why = "The Arctic Ocean holds the least water of the five."
+
+[[practice.question]]
+prompt = "Which ocean starts at the coast of Antarctica?"
+answer = "The Southern"
+wrong = ["The Arctic", "The Indian", "The Atlantic"]
+why = "The Southern Ocean starts at the coast of Antarctica."
+
+[[practice.question]]
+prompt = "Which is the third largest ocean?"
+answer = "The Indian"
+wrong = ["The Pacific", "The Arctic", "The Southern"]
+why = "The Pacific, the Atlantic, then the Indian Ocean."
+
+[[practice.question]]
+prompt = "About how much of Earth's surface does the ocean cover?"
+answer = "More than two thirds"
+wrong = ["About a quarter", "About a tenth", "All of it"]
+why = "The ocean covers about 71% of Earth's surface."
+
+[[practice.question]]
+prompt = "Which is the second largest ocean?"
+answer = "The Atlantic"
+wrong = ["The Pacific", "The Arctic", "The Southern"]
+why = "The Pacific is first, then the Atlantic."
+
+[[practice.question]]
+kind = "type"
+prompt = "Which is the largest ocean?"
+answer = "Pacific"
+accept = ["the Pacific", "Pacific Ocean", "the Pacific Ocean"]
+why = "The Pacific is the largest ocean."
+
+[[practice.question]]
+prompt = "Which ocean was named most recently?"
+answer = "The Southern"
+wrong = ["The Pacific", "The Atlantic", "The Indian"]
+why = "The Southern is the newest named ocean."

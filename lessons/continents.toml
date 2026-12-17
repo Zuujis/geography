@@ -1,0 +1,100 @@
+title = "The seven continents"
+summary = "The big pieces of land on Earth, from largest to smallest."
+order = 1
+stage = "Start here"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: Continent"
+url = "https://en.wikipedia.org/wiki/Continent"
+
+[[step]]
+title = "Big pieces of land"
+text = "A continent is one of the very large areas of land on Earth. Most English-speaking countries count seven of them: Asia, Africa, North America, South America, Antarctica, Europe and Oceania."
+
+[step.check]
+prompt = "How many continents do most English-speaking countries count?"
+answer = "7"
+wrong = ["5", "4", "10"]
+why = "Most English-speaking countries count seven continents."
+
+[[step]]
+title = "The biggest"
+text = "Asia is the largest continent. Africa is the second largest."
+
+[step.check]
+kind = "type"
+prompt = "Which continent is the largest?"
+answer = "Asia"
+why = "Asia covers the most land of all the continents."
+
+[[step]]
+title = "The smallest"
+text = "Oceania is the smallest. Australia is part of it. Europe is the next smallest."
+
+[step.check]
+prompt = "Which continent is the smallest?"
+answer = "Oceania"
+wrong = ["Europe", "Asia", "Africa"]
+why = "Oceania is the smallest of the seven."
+
+[[step]]
+kind = "example"
+title = "Two Americas"
+text = "North America and South America are two continents, joined by a narrow strip of land. North America is the larger of the two."
+
+[[step]]
+kind = "fact"
+title = "Not everyone counts seven"
+text = "Some places count the continents differently, from four to seven. For example, some join North and South America into one."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these continents in order, largest first."
+items = ["Asia", "Africa", "North America", "South America"]
+why = "From largest: Asia, Africa, North America, South America."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these continents in order, largest first."
+items = ["South America", "Antarctica", "Europe", "Oceania"]
+why = "Then come South America, Antarctica, Europe and Oceania."
+
+[[practice.question]]
+prompt = "Which is the second largest continent?"
+answer = "Africa"
+wrong = ["Asia", "Europe", "Antarctica"]
+why = "Asia is first and Africa is second."
+
+[[practice.question]]
+prompt = "Which of these is a continent?"
+answer = "Antarctica"
+wrong = ["The Pacific", "The Moon", "The Sahara"]
+why = "Antarctica is one of the seven continents."
+
+[[practice.question]]
+prompt = "Which continent includes Australia?"
+answer = "Oceania"
+wrong = ["Asia", "Europe", "Africa"]
+why = "Australia is part of Oceania."
+
+[[practice.question]]
+prompt = "Which is larger?"
+answer = "North America"
+wrong = ["South America"]
+why = "North America is the third largest continent; South America is fourth."
+
+[[practice.question]]
+prompt = "Which is larger?"
+answer = "Antarctica"
+wrong = ["Europe"]
+why = "Antarctica is fifth in size and Europe is sixth."
+
+[[practice.question]]
+kind = "type"
+prompt = "Which continent is the smallest?"
+answer = "Oceania"
+why = "Oceania is the smallest of the seven continents."

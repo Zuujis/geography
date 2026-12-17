@@ -1,0 +1,106 @@
+title = "North, south, east and west"
+summary = "The four main directions, and the ones in between."
+order = 3
+stage = "Next step"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: Cardinal direction"
+url = "https://en.wikipedia.org/wiki/Cardinal_direction"
+
+[[step]]
+title = "Four directions"
+text = "The four main directions are north, east, south and west. They are often written with their first letters: N, E, S and W."
+
+[step.check]
+kind = "type"
+prompt = "What does the letter S stand for on a compass?"
+answer = "south"
+why = "N, E, S and W stand for north, east, south and west."
+
+[[step]]
+title = "Going round"
+text = "Start facing north and turn the way a clock's hands go. You face east after a quarter turn, south after a half turn and west after three quarters."
+
+[step.check]
+kind = "order"
+prompt = "Start at north and turn the way a clock's hands go. Put the directions in order."
+items = ["North", "East", "South", "West"]
+why = "Going clockwise from north: east, south, then west."
+
+[[step]]
+title = "Opposites"
+text = "North and south are opposite each other. So are east and west."
+
+[step.check]
+prompt = "What is opposite east?"
+answer = "West"
+wrong = ["North", "South", "East"]
+why = "East and west point opposite ways."
+
+[[step]]
+kind = "example"
+title = "In between"
+text = "Halfway between north and east is northeast (NE). The others are southeast (SE), southwest (SW) and northwest (NW)."
+
+[step.check]
+prompt = "What is halfway between south and west?"
+answer = "Southwest"
+wrong = ["Northwest", "Southeast", "Northeast"]
+why = "Southwest (SW) is halfway between south and west."
+
+[[step]]
+kind = "fact"
+title = "Finding north"
+text = "A compass is the most direct way to find north. People also use the Sun, the stars and satellite navigation."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "What is opposite north?"
+answer = "South"
+wrong = ["East", "West", "North"]
+why = "North and south point opposite ways."
+
+[[practice.question]]
+prompt = "You face north and make a quarter turn the way a clock's hands go. Which way do you face?"
+answer = "East"
+wrong = ["West", "South", "North"]
+why = "A quarter turn clockwise from north is east."
+
+[[practice.question]]
+prompt = "You face north and make a half turn. Which way do you face?"
+answer = "South"
+wrong = ["East", "West", "North"]
+why = "Half way round from north is south."
+
+[[practice.question]]
+prompt = "What does NW stand for?"
+answer = "Northwest"
+wrong = ["North and west both", "Not west", "Northeast"]
+why = "NW is northwest, halfway between north and west."
+
+[[practice.question]]
+prompt = "What is halfway between north and east?"
+answer = "Northeast"
+wrong = ["Southeast", "Northwest", "Southwest"]
+why = "Northeast (NE) is halfway between north and east."
+
+[[practice.question]]
+prompt = "What is opposite northeast?"
+answer = "Southwest"
+wrong = ["Northwest", "Southeast", "South"]
+why = "Northeast and southwest point opposite ways."
+
+[[practice.question]]
+kind = "type"
+prompt = "What does the letter W stand for on a compass?"
+answer = "west"
+why = "N, E, S and W stand for north, east, south and west."
+
+[[practice.question]]
+kind = "order"
+prompt = "Start at north and go the way a clock's hands go."
+items = ["North", "Northeast", "East", "Southeast", "South"]
+why = "Northeast is between north and east, and southeast is between east and south."
